@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cyan glow ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.55"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+    <!-- Classic chess knight silhouette -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#0B1117"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M39,77 L69,77 L69,72 L39,72 Z M42,72 C42,60 47,55 53,51 C49,51 44,54 40,53 C36,52 36,46 39,43 L47,36 L44,30 L51,33 L56,29 C65,31 70,39 70,51 C70,60 66,67 66,72 Z" />
+    <!-- Cyan analysis arrow accent -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M62,38 L78,24 L75,36 L71,32 L66,40 Z" />
+</vector>

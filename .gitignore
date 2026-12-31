@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+signing.properties
+
+# Large Stockfish 19 native binaries (>100 MB uncompressed for arm64) are fetched by scripts/fetch-stockfish.sh
+app/src/main/jniLibs/arm64-v8a/libstockfish.so
+app/src/main/jniLibs/armeabi-v7a/libstockfish.so

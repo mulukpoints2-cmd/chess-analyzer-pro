@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">محلل الشطرنج برو</string>
+    <string name="app_subtitle">محرك Stockfish 19 دون اتصال</string>
+
+    <!-- Player Side -->
+    <string name="play_as">العب بـ</string>
+    <string name="white">الأبيض</string>
+    <string name="black">الأسود</string>
+
+    <!-- Turn & Game Status -->
+    <string name="white_to_move">دور الأبيض</string>
+    <string name="black_to_move">دور الأسود</string>
+    <string name="your_turn">دورك</string>
+    <string name="opponent_turn">دور الخصم</string>
+    <string name="status_check">كش ملك!</string>
+    <string name="status_checkmate_white">كش مات · فوز الأبيض</string>
+    <string name="status_checkmate_black">كش مات · فوز الأسود</string>
+    <string name="status_stalemate">تعادل · جمود (ستالميت)</string>
+    <string name="status_draw_fifty">تعادل · قاعدة 50 نقلة</string>
+    <string name="status_draw_insufficient">تعادل · قطع غير كافية</string>
+    <string name="status_draw_repetition">تعادل · تكرار ثلاثي</string>
+
+    <!-- Engine & Evaluation -->
+    <string name="eval_label">التقييم</string>
+    <string name="depth_label">العمق %1$d</string>
+    <string name="depth_sel_label">العمق %1$d/%2$d</string>
+    <string name="best_move_label">الأفضل</string>
+    <string name="top_line_label">التفريع</string>
+    <string name="white_advantage">أفضلية للأبيض</string>
+    <string name="black_advantage">أفضلية للأسود</string>
+    <string name="equal_position">موقف متعادل</string>
+    <string name="mate_in_white">مات للأبيض خلال %1$d</string>
+    <string name="mate_in_black">مات للأسود خلال %1$d</string>
+    <string name="engine_idle">المحرك متوقف</string>
+    <string name="engine_starting">جارٍ تشغيل Stockfish 19…</string>
+    <string name="engine_analyzing">جارٍ التحليل…</string>
+    <string name="engine_ready">اكتمل التحليل</string>
+    <string name="engine_unavailable">ملف Stockfish غير متاح لمعمارية المعالج هذه</string>
+    <string name="engine_error">خطأ في المحرك: %1$s</string>
+    <string name="offline_badge">دون إنترنت</string>
+
+    <!-- Primary Actions -->
+    <string name="action_undo">تراجع</string>
+    <string name="action_reset">إعادة</string>
+    <string name="action_flip">قلب الرقعة</string>
+    <string name="action_analyze">تحليل</string>
+    <string name="action_stop">إيقاف</string>
+
+    <!-- Manual Move Entry -->
+    <string name="move_input_hint">أدخل النقلة (مثال: e4, Nf3, O-O, e2e4)</string>
+    <string name="move_submit">تنفيذ</string>
+    <string name="move_invalid">نقلة غير قانونية أو غير صحيحة: %1$s</string>
+    <string name="move_applied">تم تنفيذ: %1$s</string>
+    <string name="moves_applied_count">تم تنفيذ %1$d نقلات</string>
+    <string name="no_moves_yet">اضغط على قطعة أو اكتب نقلة للبدء</string>
+    <string name="move_history_title">النقلات</string>
+    <string name="paste_fen">FEN</string>
+
+    <!-- Promotion -->
+    <string name="promote_title">ترقية البيدق</string>
+    <string name="piece_queen">وزير</string>
+    <string name="piece_rook">رخ</string>
+    <string name="piece_bishop">فيل</string>
+    <string name="piece_knight">حصان</string>
+
+    <!-- FEN Dialog -->
+    <string name="fen_dialog_title">تحميل وضعية (FEN)</string>
+    <string name="fen_input_hint">الصق نص FEN…</string>
+    <string name="fen_load">تحميل</string>
+    <string name="fen_copy">نسخ FEN الحالي</string>
+    <string name="fen_copied">تم نسخ FEN إلى الحافظة</string>
+    <string name="fen_invalid">وضعية FEN غير صالحة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">إعدادات المحرك والتطبيق</string>
+    <string name="target_depth_label">عمق التحليل المستهدف: %1$d</string>
+    <string name="infinite_mode_label">تحليل مستمر (لا نهائي)</string>
+    <string name="infinite_mode_desc">استمرار البحث الأعمق حتى تضغط إيقاف</string>
+    <string name="threads_label">أنوية المعالج: %1$d</string>
+    <string name="show_arrow_label">إظهار سهم أفضل نقلة</string>
+    <string name="auto_analyze_label">تحليل تلقائي بعد كل نقلة</string>
+    <string name="language_label">اللغة</string>
+    <string name="about_title">حول محلل الشطرنج برو</string>
+    <string name="about_text">يعمل 100% دون إنترنت، بدون إعلانات أو اشتراكات أو تسجيل دخول.\nمدعوم بمحرك Stockfish 19 الرسمي المدمج (بترخيص GNU GPL v3).</string>
+</resources>

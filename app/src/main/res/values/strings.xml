@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Chess Analyzer Pro</string>
+    <string name="app_subtitle">Offline Stockfish 19 Engine</string>
+
+    <!-- Player Side -->
+    <string name="play_as">Play as</string>
+    <string name="white">White</string>
+    <string name="black">Black</string>
+
+    <!-- Turn & Game Status -->
+    <string name="white_to_move">White to move</string>
+    <string name="black_to_move">Black to move</string>
+    <string name="your_turn">Your turn</string>
+    <string name="opponent_turn">Opponent\'s turn</string>
+    <string name="status_check">Check!</string>
+    <string name="status_checkmate_white">Checkmate · White wins</string>
+    <string name="status_checkmate_black">Checkmate · Black wins</string>
+    <string name="status_stalemate">Draw · Stalemate</string>
+    <string name="status_draw_fifty">Draw · 50-move rule</string>
+    <string name="status_draw_insufficient">Draw · Insufficient material</string>
+    <string name="status_draw_repetition">Draw · Threefold repetition</string>
+
+    <!-- Engine & Evaluation -->
+    <string name="eval_label">Eval</string>
+    <string name="depth_label">Depth %1$d</string>
+    <string name="depth_sel_label">Depth %1$d/%2$d</string>
+    <string name="best_move_label">Best</string>
+    <string name="top_line_label">Line</string>
+    <string name="white_advantage">White ahead</string>
+    <string name="black_advantage">Black ahead</string>
+    <string name="equal_position">Equal</string>
+    <string name="mate_in_white">White mates in %1$d</string>
+    <string name="mate_in_black">Black mates in %1$d</string>
+    <string name="engine_idle">Engine paused</string>
+    <string name="engine_starting">Starting Stockfish 19…</string>
+    <string name="engine_analyzing">Analyzing…</string>
+    <string name="engine_ready">Analysis complete</string>
+    <string name="engine_unavailable">Stockfish binary not available on this CPU architecture</string>
+    <string name="engine_error">Engine error: %1$s</string>
+    <string name="offline_badge">OFFLINE</string>
+
+    <!-- Primary Actions -->
+    <string name="action_undo">Undo</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_flip">Flip</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Manual Move Entry -->
+    <string name="move_input_hint">Enter move (e.g. e4, Nf3, O-O, e2e4)</string>
+    <string name="move_submit">Play</string>
+    <string name="move_invalid">Invalid or illegal move: %1$s</string>
+    <string name="move_applied">Played: %1$s</string>
+    <string name="moves_applied_count">Played %1$d moves</string>
+    <string name="no_moves_yet">Tap a piece or type a move to begin</string>
+    <string name="move_history_title">Moves</string>
+    <string name="paste_fen">FEN</string>
+
+    <!-- Promotion -->
+    <string name="promote_title">Promote pawn</string>
+    <string name="piece_queen">Queen</string>
+    <string name="piece_rook">Rook</string>
+    <string name="piece_bishop">Bishop</string>
+    <string name="piece_knight">Knight</string>
+
+    <!-- FEN Dialog -->
+    <string name="fen_dialog_title">Load Position (FEN)</string>
+    <string name="fen_input_hint">Paste FEN string…</string>
+    <string name="fen_load">Load</string>
+    <string name="fen_copy">Copy current FEN</string>
+    <string name="fen_copied">FEN copied to clipboard</string>
+    <string name="fen_invalid">Invalid FEN position</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">Engine &amp; App Settings</string>
+    <string name="target_depth_label">Target Depth: %1$d</string>
+    <string name="infinite_mode_label">Infinite Analysis</string>
+    <string name="infinite_mode_desc">Keep searching deeper until you tap Stop</string>
+    <string name="threads_label">CPU Threads: %1$d</string>
+    <string name="show_arrow_label">Show Best Move Arrow</string>
+    <string name="auto_analyze_label">Auto-Analyze on Move</string>
+    <string name="language_label">Language</string>
+    <string name="about_title">About Chess Analyzer Pro</string>
+    <string name="about_text">100% offline, ad-free, no login or paid APIs.\nPowered by the embedded official Stockfish 19 engine (licensed under GNU GPL v3).</string>
+</resources>

@@ -1,0 +1,10 @@
+Chess Analyzer Pro
+Copyright (c) 2026 Chess Analyzer Pro Contributors
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0),
+compatible with the embedded official Stockfish 19 chess engine.
+
+Third-Party Notice:
+- Stockfish 19 (https://github.com/official-stockfish/Stockfish/releases/tag/sf_19)
+  Copyright (C) 2004-2026 The Stockfish developers (see AUTHORS file in upstream release).
+  Licensed under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html).
